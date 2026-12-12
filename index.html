@@ -58,11 +58,8 @@
         -webkit-backdrop-filter:blur(16px) saturate(1.3);
         box-shadow:0 18px 44px rgba(0,0,0,.42);
       }
-      .brand{ display:flex; align-items:center; gap:14px; text-decoration:none; min-height:56px; }
-      .brand img{ width:58px; height:58px; border-radius:14px; box-shadow:0 6px 18px rgba(0,0,0,.35); }
-      .brand .bname{ font-weight:800; font-style:italic; font-size:1.32rem; letter-spacing:.01em; line-height:1.05; display:block; }
-      .brand .bname .bparana{ display:block; font-size:.98rem; font-weight:700; }
-      .brand .bsub{ display:block; font-size:.72rem; color:var(--muted); letter-spacing:.04em; text-transform:uppercase; margin-top:3px; font-weight:600; }
+      .brand{ display:flex; align-items:center; text-decoration:none; flex:none; }
+      .brand img{ width:88px; height:88px; border-radius:18px; box-shadow:0 8px 22px rgba(0,0,0,.35); }
       nav.mainnav{ margin-left:auto; }
       nav.mainnav ul{ list-style:none; display:flex; gap:4px; margin:0; padding:0; flex-wrap:wrap; }
       nav.mainnav a{
@@ -306,13 +303,16 @@
         .cdl-grid{ grid-template-columns:repeat(2, 1fr); }
         .footer-grid{ grid-template-columns:1fr 1fr; }
       }
+      @media (max-width: 980px){
+        .brand img{ width:84px; height:84px; }
+      }
       @media (max-width: 720px){
         .menu-btn{ display:block; }
         nav.mainnav{ display:none; width:100%; margin-left:0; }
         nav.mainnav.open{ display:block; }
         nav.mainnav ul{ flex-direction:column; gap:2px; padding-top:8px; }
         nav.mainnav a{ width:100%; padding:10px 14px; }
-        .brand .bsub{ display:none; }
+        .brand img{ width:76px; height:76px; border-radius:16px; }
       }
       @media (max-width: 560px){
         .pilares, .bandeiras, .servicos, .agenda, .stats{ grid-template-columns:1fr; }
@@ -331,10 +331,6 @@
       <div class="topcard">
         <a class="brand" href="#inicio" aria-label="FCDL Paraná, início">
           <img src="data:image/jpeg;base64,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" alt="Logomarca oficial da FCDL Paraná" width="150" height="150" />
-          <span>
-            <span class="bname">FCDL<span class="bparana">Paraná</span></span>
-            <span class="bsub">Federação das Câmaras de Dirigentes Lojistas do Paraná</span>
-          </span>
         </a>
         <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
         <nav class="mainnav" id="mainNav" aria-label="Navegação principal">
