@@ -269,6 +269,27 @@
       @media (max-width: 980px){ .calendario-panel{ grid-template-columns:1fr; } .calendario-art{ max-width:340px; } .cal-grid{ grid-template-columns:repeat(2, 1fr); } }
       @media (max-width: 560px){ .cal-grid{ grid-template-columns:1fr; } .calendario-panel{ padding:22px; } }
 
+      /* CDL Jovem */
+      .dli-panel{ margin-top:18px; padding:30px 32px; border-top:4px solid var(--yellow); border-radius:6px 6px var(--radius) var(--radius); }
+      .dli-panel .k{
+        font-family:"Archivo Narrow", sans-serif; font-weight:700; letter-spacing:.16em; text-transform:uppercase;
+        font-size:.78rem; color:var(--yellow); margin:0 0 10px;
+      }
+      .dli-panel h3{ margin:0 0 12px; font-size:1.45rem; font-weight:800; line-height:1.25; }
+      .dli-panel p{ color:var(--muted); margin:0 0 14px; font-size:1rem; max-width:78ch; }
+      .dli-panel p strong{ color:var(--ink); }
+      .dli-stats{ display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 22px; }
+      .dli-stats span{
+        border:1px solid var(--glass-border); background:rgba(255,255,255,.06); border-radius:999px;
+        padding:8px 16px; font-weight:700; font-size:.92rem;
+      }
+      .dli-stats span.hl{ background:var(--yellow); color:#231a00; border-color:transparent; }
+      .jovem-convite{ margin-top:18px; padding:26px 28px; display:flex; gap:20px; align-items:center; flex-wrap:wrap; justify-content:space-between; }
+      .jovem-convite h3{ margin:0 0 6px; font-size:1.22rem; font-weight:800; }
+      .jovem-convite p{ margin:0; color:var(--muted); font-size:.98rem; max-width:62ch; }
+      .jovem-convite p a{ color:var(--yellow); font-weight:700; }
+      @media (max-width: 560px){ .dli-panel{ padding:22px; } .jovem-convite{ padding:22px; } }
+
       /* Rodapé */
       footer{ margin-top:76px; position:relative; }
       .footer-panel{
@@ -345,6 +366,7 @@
             <li><a href="#representacao">Representação</a></li>
             <li><a href="#bandeiras">Bandeiras</a></li>
             <li><a href="#cdls">CDLs do Paraná</a></li>
+            <li><a href="#cdl-jovem">CDL Jovem</a></li>
             <li><a href="#informe">Informe</a></li>
             <li><a href="#calendario">Calendário 2027</a></li>
             <li><a href="#servicos">Serviços</a></li>
@@ -572,6 +594,56 @@
             <p style="color:var(--muted); margin:0 0 14px; max-width:68ch">A relação completa e atualizada das CDLs do Paraná será publicada nesta página. Enquanto isso, fale com a Federação para localizar a CDL do seu município, conhecer os serviços disponíveis e saber como participar do Sistema CNDL na sua cidade.</p>
             <p style="margin:0 0 20px">Atendimento da Federação: <a href="mailto:atendimento@fcdlpr.org.br" style="color:var(--yellow); font-weight:700">atendimento@fcdlpr.org.br</a></p>
             <a class="btn btn-yellow" href="mailto:atendimento@fcdlpr.org.br">Falar com a Federação</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CDL Jovem do Paraná -->
+      <section id="cdl-jovem">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="sec-tag">Nova geração do varejo</p>
+            <h2>CDL Jovem do <em>Paraná</em></h2>
+            <p>A CDL Jovem é o braço jovem do Sistema CNDL. Ela reúne jovens empresários do comércio e dos serviços dentro das CDLs, forma as novas lideranças do movimento lojista e leva adiante as causas do varejo. No Paraná, a CDL Jovem atua junto às CDLs do estado e à FCDL Paraná.</p>
+          </div>
+          <div class="pilares">
+            <article class="glass pilar reveal">
+              <span class="num">Frente 1</span>
+              <h3>Formação de lideranças</h3>
+              <p>Prepara jovens empresários para dirigir empresas e entidades do comércio.</p>
+            </article>
+            <article class="glass pilar reveal">
+              <span class="num">Frente 2</span>
+              <h3>Empreendedorismo e inovação</h3>
+              <p>Conecta a nova geração de lojistas e estimula novos negócios.</p>
+            </article>
+            <article class="glass pilar reveal">
+              <span class="num">Frente 3</span>
+              <h3>Mobilização pelas causas do comércio</h3>
+              <p>Encabeça campanhas nacionais de conscientização, com destaque para o Dia Livre de Impostos.</p>
+            </article>
+          </div>
+
+          <div class="glass dli-panel reveal">
+            <p class="k">Campanha nacional · CNDL e CDL Jovem</p>
+            <h3>Dia Livre de Impostos (DLI)</h3>
+            <p>A maior campanha nacional de conscientização sobre a carga tributária, realizada pela CNDL e encabeçada pela CDL Jovem. Por um dia, lojistas de todo o país vendem com descontos equivalentes aos impostos embutidos nos preços, que podem chegar a <strong>70%</strong>, e são os próprios lojistas que absorvem os tributos, sem nenhuma isenção do governo, para mostrar na prática quanto do preço final é imposto.</p>
+            <p>A <strong>20ª edição, em 28 de maio de 2026</strong>, reuniu mais de <strong>50 mil estabelecimentos</strong> em todos os estados.</p>
+            <div class="dli-stats">
+              <span class="hl">Descontos de até 70%</span>
+              <span>20ª edição · 28 de maio de 2026</span>
+              <span>+50 mil estabelecimentos</span>
+              <span>Todos os estados</span>
+            </div>
+            <a class="btn btn-yellow" href="https://dialivredeimpostos.org.br/" target="_blank" rel="noopener">Site oficial da campanha</a>
+          </div>
+
+          <div class="glass jovem-convite reveal">
+            <div>
+              <h3>Faça parte da CDL Jovem</h3>
+              <p>Jovens empresários podem participar da CDL Jovem pela CDL da sua cidade. Para saber mais, fale com a Federação pelo e-mail <a href="mailto:atendimento@fcdlpr.org.br">atendimento@fcdlpr.org.br</a>.</p>
+            </div>
+            <a class="btn btn-ghost" href="mailto:atendimento@fcdlpr.org.br">Falar com a Federação</a>
           </div>
         </div>
       </section>
